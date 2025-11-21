@@ -1,0 +1,22 @@
+{
+  "name": "zenclass-mongodb",
+  "version": "1.0.0",
+  "description": "MongoDB database design for Zen Class Programme",
+  "main": "queries.js",
+  "scripts": {
+    "insert-data": "node insertSampleData.js",
+    "run-queries": "node queries.js",
+    "setup": "npm install && node insertSampleData.js"
+  },
+  "keywords": [
+    "mongodb",
+    "zenclass",
+    "database"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mongodb": "^6.0.0"
+  }
+}
+
